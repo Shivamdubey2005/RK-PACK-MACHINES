@@ -1,13 +1,184 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>rk-pack-machine</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RK Pack Machines</title>
+<meta name="claude:search" content="Business website for RK Pack Machines, packaging machinery in Raniya, Kanpur Nagar. Shows filling, sealing, capping, pouch packing and conveyor machines with prices, services, contacts and a WhatsApp enquiry form. Black, red and warm white premium look.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111315;--red:#c1202f;--paper:#f6f4f1;--mute:#6b6b6b;--line:#e4e0da}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:16px/1.65 'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.18;letter-spacing:-.015em}h2{font-size:clamp(28px,4vw,42px);margin-bottom:10px}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}.wrap{max-width:1180px;margin:auto;padding:0 22px}section{padding:88px 0}
+.tag{color:var(--red);font-weight:700;font-size:14px;margin-bottom:10px}.sub{color:var(--mute);max-width:600px}
+.btn{display:inline-block;background:var(--red);color:#fff;font:700 15px 'DM Sans',sans-serif;padding:14px 24px;border:1px solid var(--red);border-radius:6px;cursor:pointer;transition:.25s}
+.btn:hover{transform:translateY(-2px)}.btn.line{background:none;border-color:#ffffff55}.btn.wa{background:#12804a;border-color:#12804a}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:14px;min-height:76px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto}.brand img{width:70px}
+.brand b{display:block;font:800 18px Sora,sans-serif;color:var(--red)}.brand span{display:block;font-size:12px;color:var(--mute)}
+nav{display:flex;gap:26px;font-weight:500;font-size:15px}nav a:hover{color:var(--red)}
+#menu{display:none;background:none;border:1px solid var(--line);border-radius:6px;font-size:20px;padding:5px 12px;color:var(--ink)}
+@media(max-width:900px){#menu{display:block}nav{display:none;width:100%;flex-direction:column;gap:10px;padding-bottom:16px}nav.open{display:flex}}
+@media(max-width:420px){.brand img{width:52px}.brand b{font-size:15px}.brand span{font-size:10px}}
+</style>
+<header><div class="wrap">
+<a class="brand" href="#home"><img src="/img/mark.png" alt="RK Pack Machines logo"><div><b>RK PACK MACHINES</b><span>Raniya, Kanpur Nagar, Uttar Pradesh</span></div></a>
+<button id="menu" aria-label="Open menu">☰</button>
+<nav id="nav"><a href="#about">About Us</a><a href="#machines">Machines</a><a href="#services">Services</a><a href="#catalogue">Catalogue</a><a href="#contact">Contact Us</a></nav>
+</div></header>
+
+<style>
+.hero{background:radial-gradient(700px 500px at 78% 45%,#c1202f40,transparent 70%),var(--ink);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+h1{font-size:clamp(36px,5.4vw,64px);margin:6px 0 22px}h1 span{color:#ee4a55}
+.hero p{color:#c9c9cc;font-size:18px;max-width:520px}.hero .tag{color:#ee4a55}.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.frame{background:#fff;padding:14px;border-radius:14px;max-width:420px;width:100%;justify-self:end;box-shadow:0 40px 80px #0008}
+.frame img{width:100%;border-radius:6px}.frame div{padding:12px 4px 0;color:var(--ink);font-weight:700}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.frame{justify-self:center}}
+</style>
+<section class="hero" id="home"><div class="wrap"><div>
+<div class="tag">Advanced packaging machinery solutions</div>
+<h1>Engineering Quality. <span>Delivering Performance.</span></h1>
+<p>Explore our range of filling, sealing, wrapping and packaging machinery designed for industrial packaging needs.</p>
+<div class="row"><a class="btn" href="#machines">Explore Machines</a><a class="btn line" href="#contact">Get In Touch</a></div></div>
+<div class="shot"><img src="/img/c-hero.jpg" alt="Liquid filling, powder filling and pouch packing machines"></div>
+</div></section>
+
+<div class="strip" aria-hidden="true"><div><span>Liquid Filling</span><span>Powder Filling</span><span>Overwrapping</span><span>Foil Sealing</span><span>Capping</span><span>Pouch Packing</span><span>SS Chain Conveyor</span><span>Liquid Filling</span><span>Powder Filling</span><span>Overwrapping</span><span>Foil Sealing</span><span>Capping</span><span>Pouch Packing</span><span>SS Chain Conveyor</span></div></div>
+
+<style>#about{background:#fff;border-bottom:1px solid var(--line);padding:64px 0;text-align:center}#about .sub{margin:auto;font-size:19px;max-width:720px}</style>
+<section id="about"><div class="wrap"><div class="tag">About RK Pack Machines</div><h2>Your trusted partner in packaging machinery</h2>
+<p class="sub">We provide quality-driven, efficient and reliable packaging machinery solutions to help businesses grow and succeed in a competitive world.</p>
+<div class="vm"><div><h3>Our Vision</h3><p>To become a trusted name in the packaging machinery industry through innovation, engineering excellence and customer satisfaction.</p></div>
+<div><h3>Our Mission</h3><p>To manufacture reliable, efficient and high-quality packaging machines that help businesses improve their production and packaging processes.</p></div></div>
+<h3 class="wh">Why Choose Us?</h3><ul class="why"><li>Quality Manufacturing</li><li>Precision Engineering</li><li>Strong Machine Construction</li><li>Reliable Performance</li><li>Easy Operation</li><li>Customer Satisfaction</li><li>After-Sales Support</li></ul></div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:22px;margin-top:40px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 22px 45px #0000001a}
+.pic{height:300px;padding:18px;background:#fff}.pic img{width:100%;height:100%;object-fit:contain}
+.info{padding:22px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px;flex:1}.info h3{font-size:19px}.info p{color:var(--mute);font-size:15px}
+.models{display:flex;flex-wrap:wrap;gap:6px}.models span{font-size:12px;background:#f8e9ea;color:#9d1926;padding:4px 10px;border-radius:99px}
+.foot{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;align-items:center;gap:8px}.foot b{font:800 18px Sora,sans-serif;color:var(--red)}.foot a{font-weight:700;font-size:14px}
+@media(max-width:380px){.grid{grid-template-columns:1fr}}
+</style>
+<section id="machines"><div class="wrap"><div class="tag">Our machinery</div><h2>Explore Our Machines</h2><p class="sub">Find suitable packaging machinery for your business requirements.</p><div class="grid" id="cards"></div></div></section>
+
+<style>
+#services{background:var(--ink);color:#fff}.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px;margin-top:36px}
+.three div{border-top:3px solid var(--red);padding-top:20px}.three p{color:#b7b7bb}.three h3{margin-bottom:8px;font-size:20px}
+</style>
+<section id="services"><div class="wrap"><div class="tag">Our services</div><h2>Packaging Machinery Solutions</h2><div class="three">
+<div><h3>Machinery Solutions</h3><p>Explore different packaging machinery options.</p></div>
+<div><h3>Technical Assistance</h3><p>Contact our team for machine-related enquiries.</p></div>
+<div><h3>Customer Support</h3><p>Connect with our proprietors for assistance.</p></div></div></div></section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.gal figure{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}.gal img{width:100%;height:230px;object-fit:contain}
+.gal figcaption{font-weight:700;font-size:14px;padding-top:10px}
+@media(max-width:860px){.gal{grid-template-columns:1fr 1fr}.gal img{height:170px}}
+</style>
+<section id="catalogue"><div class="wrap"><div class="tag">Company catalogue</div><h2>Browse Our Catalogue</h2><p class="sub">Tap any page to read it full size.</p>
+<div class="gal"><figure><img src="/img/cat-1.jpg" alt="Cover"><figcaption>Cover</figcaption></figure><figure><img src="/img/cat-2.jpg" alt="About us"><figcaption>About us</figcaption></figure><figure><img src="/img/cat-3.jpg" alt="Products"><figcaption>Products</figcaption></figure><figure><img src="/img/cat-4.jpg" alt="Contact"><figcaption>Contact</figcaption></figure></div><p style="margin-top:28px"><a class="btn" href="/RK-Pack-Machines-Catalogue.pdf" download>Download Catalogue (PDF, 14 MB)</a></p></div></section>
+
+<style>
+#contact{background:#fff}.cols{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:36px}
+.person{border:1px solid var(--line);border-radius:12px;padding:22px;margin-bottom:16px}.person h3{font-size:19px}.person p{color:var(--mute);font-size:14px}
+.person strong{display:block;margin:8px 0;font-size:18px;overflow-wrap:anywhere}.person .btn{padding:9px 18px;margin:4px 6px 0 0;font-size:14px}
+form{background:var(--paper);padding:28px;border-radius:12px;display:grid;gap:12px;align-content:start}
+input,select,textarea{width:100%;font:inherit;padding:13px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink)}
+#send{text-align:center}[hidden]{display:none!important}
+footer{background:var(--ink);color:#b7b7bb;text-align:center;padding:44px 20px;font-size:14px}footer b{display:block;color:#fff;font:800 20px Sora,sans-serif;margin-bottom:8px}
+@media(max-width:860px){.cols{grid-template-columns:1fr}}
+</style>
+<section id="contact"><div class="wrap"><div class="tag">Get in touch</div><h2>Contact RK Pack Machines</h2><p class="sub">Have a machinery enquiry? Contact our proprietors directly.</p>
+<div class="cols"><div>
+<div class="person"><h3>Ramesh Yadav</h3><p>Proprietor</p><strong>+91 95612 45990</strong><a class="btn" href="tel:+919561245990">Call Now</a><a class="btn wa" href="https://wa.me/919561245990" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="person"><h3>Shailesh Yadav</h3><p>Proprietor</p><strong>+91 98929 06532</strong><a class="btn" href="tel:+919892906532">Call Now</a><a class="btn wa" href="https://wa.me/919892906532" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="person"><h3>Email and location</h3><strong>rkpackmachines1984@mail.com</strong><p>Raniya, Kanpur Nagar, Uttar Pradesh</p><a class="btn" href="mailto:rkpackmachines1984@mail.com">Send Email</a><a class="btn wa" href="https://www.google.com/maps/search/?api=1&query=Raniya+Kanpur+Nagar" target="_blank" rel="noopener">View Location</a></div>
+</div>
+<form id="f"><h3>Send Your Enquiry</h3>
+<input name="Name" placeholder="Your Name" aria-label="Your name" required>
+<input name="Email" type="email" placeholder="Your Email" aria-label="Your email">
+<input name="Phone" type="tel" placeholder="Phone Number" aria-label="Phone number" required>
+<select name="Machine" aria-label="Machine"></select>
+<textarea name="Message" rows="4" placeholder="Your Message" aria-label="Your message" required></textarea>
+<button class="btn">Prepare WhatsApp Enquiry</button>
+<a class="btn wa" id="send" target="_blank" rel="noopener" hidden>Send on WhatsApp</a></form>
+</div></div></section>
+<footer><b>RK PACK MACHINES</b>Raniya, Kanpur Nagar, Uttar Pradesh<br>© <span id="yr"></span> RK Pack Machines. All Rights Reserved.</footer>
+<style>
+:root{--paper:#f4f1ec;--gold:#c9a46a}
+h1{font-weight:600;font-size:clamp(38px,6vw,76px);letter-spacing:-.035em}h2{font-weight:600;font-size:clamp(30px,4.6vw,50px)}
+section{padding:112px 0}.btn{border-radius:99px;padding:15px 28px}
+header{background:#0b0c0ef2;border-color:#ffffff14;color:#fff}.brand img{background:#fff;border-radius:8px;padding:4px}.brand b{color:#fff}.brand span{color:#a9a9ae}
+nav a:hover{color:var(--gold)}#menu{color:#fff;border-color:#ffffff33}
+.hero{position:relative;overflow:hidden;padding:104px 0 120px;background:radial-gradient(800px 600px at 80% 40%,#c1202f45,transparent 70%),linear-gradient(#0b0c0e,#15161a)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(#000,transparent 75%);mask-image:radial-gradient(#000,transparent 75%)}
+.hero .wrap{position:relative}.hero h1 span{background:linear-gradient(90deg,#ff5a64,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stage{position:relative;justify-self:end;width:100%;max-width:430px}.stage::before{content:"";position:absolute;inset:-46px;border:2px dashed #c9a46a55;border-radius:50%;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}.frame{position:relative;border-radius:200px 200px 18px 18px;padding:12px;max-width:none}.frame img{border-radius:190px 190px 10px 10px}.frame div{text-align:center;padding:14px 0 4px}
+.strip{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;padding:16px 0;font:600 15px Sora,sans-serif}
+.strip div{display:inline-block;animation:slide 30s linear infinite}.strip span{padding:0 28px}.strip span::after{content:"✦";margin-left:56px;opacity:.6}
+@keyframes slide{to{transform:translateX(-50%)}}
+#about{padding:96px 0}.tag::before{content:"";display:inline-block;width:28px;height:2px;background:var(--red);vertical-align:middle;margin-right:10px}
+.grid{grid-template-columns:repeat(3,1fr)}.card{border-radius:18px}.pic{overflow:hidden}.pic img{transition:transform .6s}.card:hover .pic img{transform:scale(1.06)}
+.card:first-child,.card:last-child{grid-column:span 2;flex-direction:row}.card:first-child .pic,.card:last-child .pic{width:50%;height:auto;min-height:360px;position:relative}
+.card:first-child .pic img,.card:last-child .pic img{position:absolute;inset:18px;width:calc(100% - 36px);height:calc(100% - 36px)}
+.card:first-child .info,.card:last-child .info{border-top:0;justify-content:center;padding:34px;background:var(--ink);color:#fff}
+.card:first-child .info p,.card:last-child .info p{color:#b9b9be}.card:first-child .foot,.card:last-child .foot{margin-top:14px;flex-wrap:wrap}.card:first-child .foot b,.card:last-child .foot b{color:var(--gold)}
+.three{gap:18px}.three div{border:1px solid #ffffff1c;border-radius:18px;padding:34px;background:linear-gradient(160deg,#ffffff0d,transparent)}
+.three div::before{content:"";display:block;width:36px;height:3px;background:var(--gold);margin-bottom:24px}
+.gal figure{border-radius:16px;cursor:zoom-in;transition:.3s}.gal figure:hover{transform:translateY(-6px);box-shadow:0 18px 36px #0000001a}
+.person,form{border-radius:18px}input,select,textarea{border-radius:10px}
+dialog{margin:auto;border:0;border-radius:16px;padding:14px;max-width:min(520px,92vw)}dialog::backdrop{background:#000c}dialog img{width:min(480px,82vw);max-height:70vh;object-fit:contain}dialog p{text-align:center;font-weight:700;padding-top:8px}
+.float{position:fixed;right:18px;bottom:18px;z-index:10;box-shadow:0 10px 30px #0006}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.js .rv.in{opacity:1;transform:none}
+@media(max-width:900px){section{padding:76px 0}.grid{grid-template-columns:1fr 1fr}.card:first-child,.card:last-child{grid-column:1/-1}.stage{justify-self:center;max-width:340px;margin-top:20px}.stage::before{inset:-18px}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.card:first-child,.card:last-child{flex-direction:column}.card:first-child .pic,.card:last-child .pic{width:100%;min-height:300px}}
+.hero .wrap{grid-template-columns:.9fr 1.1fr}.hero h1{font-size:clamp(36px,4.6vw,60px)}
+.shot{border-radius:20px;overflow:hidden;border:1px solid #ffffff26;box-shadow:0 40px 90px #000a}.shot img{width:100%}
+.pic{padding:0}.pic img{object-fit:cover}.card:first-child .pic img,.card:last-child .pic img{inset:0;width:100%;height:100%}
+#about{text-align:left}#about .sub{margin:0}.vm{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px}.vm div{background:var(--paper);border-left:3px solid var(--red);border-radius:14px;padding:30px}.vm p{color:var(--mute);margin-top:8px}
+.wh{margin:48px 0 18px;font-size:22px}.why{list-style:none;display:flex;flex-wrap:wrap;gap:12px}.why li{background:var(--ink);color:#fff;border-radius:99px;padding:11px 22px;font-weight:500}.why li::before{content:"✓";color:var(--gold);margin-right:10px}
+.gal figure{padding:10px}.gal img{height:auto}
+dialog{max-width:94vw;max-height:94vh}dialog img{width:auto;max-width:86vw;max-height:80vh;margin:auto}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.vm{grid-template-columns:1fr}.gal img{height:auto}}
+</style>
+<a class="btn wa float" href="https://wa.me/919561245990" target="_blank" rel="noopener">WhatsApp</a>
+<dialog id="zoom"><img id="zi" alt=""><p id="zt"></p></dialog>
+<script>
+const M=[
+['Liquid Filling Machine','₹85,000','/img/c-liquid.jpg','Accurate and reliable filling for liquid products such as water, beverages, oils and chemicals.',['Servo Model','Gravity Model','Flowmeter Model','Volumetric Model']],
+['Powder Filling Machine','₹65,000','/img/c-powder.jpg','Precise filling of spices, flour, milk powder and other powder or granulated products.'],
+['Overwrapping Machine','Contact for Price','/img/c-overwrapping.jpg','Overwraps cartons and individual products in protective film for a neat, professional finish.'],
+['Foil Sealing Machine','Contact for Price','/img/c-foil-sealing.jpg','Reliable foil sealing for bottles and containers to keep products intact and fresh.'],
+['Capping Machine','Contact for Price','/img/c-capping.jpg','Suits various bottle and cap types for secure, consistent capping.'],
+['Pouch Packing Machine','Contact for Price','/img/c-pouch-packing.jpg','Efficient packing for a wide range of products in flexible pouches.'],
+['SS Chain Conveyor','Contact for Price','/img/c-ss-chain-conveyor.jpg','Durable and hygienic conveying for smooth material flow across your production line.']];
+const $=id=>document.getElementById(id),f=$('f');
+M.forEach(([n,p,i,d,m])=>{
+$('cards').insertAdjacentHTML('beforeend',`<article class="card"><div class="pic"><img src="${i}" alt="${n}"></div><div class="info"><h3>${n}</h3><p>${d}</p>${m?`<div class="models">${m.map(x=>`<span>${x}</span>`).join('')}</div>`:''}<div class="foot"><b>${p}</b><a href="#contact" data-m="${n}">Enquire Now →</a></div></div></article>`);
+f.Machine.add(new Option(n))});
+document.querySelectorAll('[data-m]').forEach(a=>a.onclick=()=>{f.Machine.value=a.dataset.m;$('send').hidden=true});
+$('menu').onclick=()=>$('nav').classList.toggle('open');
+$('nav').onclick=()=>$('nav').classList.remove('open');
+f.onsubmit=e=>{e.preventDefault();const t=[...new FormData(f)].filter(x=>x[1]).map(x=>x.join(': ')).join('\n');$('send').href='https://wa.me/919561245990?text='+encodeURIComponent(t);$('send').hidden=false};
+f.oninput=()=>$('send').hidden=true;
+$('yr').textContent=new Date().getFullYear();
+
+const z=$('zoom');document.querySelectorAll('.gal figure').forEach(g=>g.onclick=()=>{const i=g.querySelector('img');$('zi').src=i.src;$('zi').alt=i.alt;$('zt').textContent=i.alt;z.showModal()});z.onclick=()=>z.close();
+if('IntersectionObserver'in window){document.documentElement.classList.add('js');const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target);setTimeout(()=>e.target.classList.remove('rv','in'),900)}}),{threshold:.1});document.querySelectorAll('.card,.three div,.gal figure,.person,form,h2').forEach(el=>{el.classList.add('rv');o.observe(el)})}
+</script>
+</body>
 </html>
